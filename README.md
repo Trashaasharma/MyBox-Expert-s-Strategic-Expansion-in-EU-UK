@@ -6,7 +6,7 @@ A market-entry strategy for a real packaging firm, written as a university consu
 
 **Slides:** [MyBox_Expert_Strategy_Deck.pdf](MyBox_Expert_Strategy_Deck.pdf) (17 slides)
 
-![Strategic group map](stratgeic_group_map[1])
+![Strategic group map](stratgeic_group_map[1].pptx)
 
 ## What I found
 
